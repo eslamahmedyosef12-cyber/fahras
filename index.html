@@ -1323,7 +1323,7 @@ var DATA = [
     paintSubjectHead();
     viewHome.classList.remove("on"); viewSubject.classList.add("on");
     window.scrollTo({top:0, behavior:"instant" in window ? "instant" : "auto"});
-    if(history.pushState) history.pushState({s:id}, "", "#" + id);
+    try{ if(history.pushState) history.pushState({s:id}, "", "#" + id); }catch(e){}
   }
 
   function paintSubjectHead(){
@@ -1337,7 +1337,7 @@ var DATA = [
     viewSubject.classList.remove("on"); viewHome.classList.add("on");
     paintCards(); paintGlobal();
     window.scrollTo(0,0);
-    if(push && history.pushState) history.pushState({}, "", location.pathname + location.search);
+    try{ if(push && history.pushState) history.pushState({}, "", location.pathname + location.search); }catch(e){}
   }
 
   el("backBtn").addEventListener("click", function(){ goHome(true); });
