@@ -105,9 +105,9 @@
   .row:active{transform:scale(.99)}
   .num{flex:0 0 28px;height:28px;border-radius:9px;display:grid;place-items:center;
     font-size:13px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.05);border:1px solid var(--line)}
-  .row .txt{flex:1;min-width:0}
-  .row .t{font-size:15.5px;line-height:1.45}
-  .row .p{font-size:12.5px;color:var(--dim);margin-top:3px}
+  .row .txt{flex:1;min-width:0;display:block}
+  .row .t{display:block;font-size:15.5px;line-height:1.45;text-align:right}
+  .row .p{display:block;font-size:12.5px;color:var(--dim);margin-top:4px;text-align:right;line-height:1.5}
   .box{flex:0 0 24px;height:24px;margin-top:2px;border-radius:8px;border:1.8px solid var(--line2);
     display:grid;place-items:center;transition:all .2s ease}
   .box svg{width:14px;height:14px;opacity:0;transform:scale(.6);transition:all .2s ease}
@@ -150,7 +150,7 @@
     <div class="head">
       <div class="kicker"><i></i> أولى ثانوي أزهري · الترم الأول</div>
       <h1>فهرس كل المواد</h1>
-      <p class="sub">دوس على المادة، وبعدين على الدرس اللي خلصته يتحط عليه ✓</p>
+      <p class="sub">دوس على المادة، وبعدين على الدرس اللي خلصته يتحط عليه علامة ✓ — ٢٠٢ درس في ١٨ مادة</p>
     </div>
     <div class="cards" id="cards"></div>
     <footer>
@@ -161,7 +161,7 @@
   </section>
 
   <section class="view" id="viewSubject">
-    <button class="back" id="backBtn" type="button">‹ كل المواد</button>
+    <button class="back" id="backBtn" type="button">› كل المواد</button>
     <div class="head">
       <div class="kicker"><i></i> <span id="sKicker">الترم الأول</span></div>
       <h1 id="sTitle">—</h1>
