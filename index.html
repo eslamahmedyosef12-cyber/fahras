@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="فهرس كل مواد أولى ثانوي أزهري — الترم الأول. علّم على الدروس اللي خلصتها والتقدم بيتحفظ لوحده.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080d18'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%232dd4bf' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<title>فهرس المواد · أولى ثانوي أزهري</title>
+<style>
+  :root{
+    --bg:#080d18; --bg2:#0b1424; --card:#111c30; --card2:#16233b;
+    --line:#22314d; --line2:#2f4162;
+    --text:#eef4ff; --muted:#9fb2ce; --dim:#6d80a0;
+    --cyan:#38bdf8; --teal:#2dd4bf; --violet:#a78bfa; --pink:#f472b6; --ok:#34d399;
+    --shadow:0 12px 32px rgba(0,0,0,.45);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;min-height:100dvh;color:var(--text);
+    font-family:"Segoe UI","Noto Naskh Arabic","Noto Sans Arabic",Tahoma,system-ui,-apple-system,sans-serif;
+    font-size:17px;line-height:1.55;
+    background:
+      radial-gradient(900px 520px at 92% -10%, #1b2c50 0%, rgba(27,44,80,0) 60%),
+      radial-gradient(700px 460px at -12% 4%, #16263f 0%, rgba(22,38,63,0) 58%),
+      var(--bg);
+    padding-bottom:calc(26px + env(safe-area-inset-bottom));
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 14px}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+  /* ===== الهيدر ===== */
+  .top{
+    position:sticky;top:0;z-index:30;
+    padding:calc(10px + env(safe-area-inset-top)) 0 10px;
+    background:linear-gradient(180deg,rgba(8,13,24,.98) 0%,rgba(8,13,24,.94) 68%,rgba(8,13,24,0) 100%);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  }
+  .bar{
+    background:linear-gradient(160deg,var(--card2),var(--card));
+    border:1px solid var(--line);border-radius:18px;padding:11px 15px 13px;box-shadow:var(--shadow);
+  }
+  .bar-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+  .bar-title{font-size:15px;font-weight:700;letter-spacing:.2px}
+  .bar-title b{color:var(--teal);font-size:17px}
+  .pct{font-size:13px;color:var(--muted);background:rgba(255,255,255,.05);border:1px solid var(--line);
+       padding:1px 10px;border-radius:999px;min-width:48px;text-align:center}
+  .track{height:10px;border-radius:999px;background:#0d1728;border:1px solid var(--line);overflow:hidden}
+  .fill{height:100%;width:0;border-radius:999px;
+    background:linear-gradient(90deg,var(--teal),var(--cyan) 52%,var(--violet));
+    transition:width .45s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 16px rgba(56,189,248,.45)}
+
+  /* ===== العناوين ===== */
+  .head{padding:16px 4px 6px}
+  .kicker{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--teal);
+    background:rgba(45,212,191,.09);border:1px solid rgba(45,212,191,.28);padding:3px 11px;border-radius:999px}
+  .kicker i{width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal)}
+  h1{font-size:26px;line-height:1.3;margin:11px 0 6px;letter-spacing:-.2px}
+  .sub{margin:0;color:var(--muted);font-size:14px}
+
+  /* ===== قايمة المواد ===== */
+  .cards{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+  .card{
+    display:flex;align-items:center;gap:13px;width:100%;text-align:right;
+    background:linear-gradient(155deg,var(--card2) 0%,var(--card) 100%);
+    border:1px solid var(--line);border-radius:16px;padding:13px 14px;
+    transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+  }
+  .card:active{transform:scale(.985)}
+  .card .em{font-size:22px;width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;
+    border-radius:13px;background:rgba(255,255,255,.045);border:1px solid var(--line)}
+  .card .body{flex:1;min-width:0}
+  .card .name{font-size:16px;font-weight:700;display:flex;align-items:center;gap:7px}
+  .card .meta{font-size:12.5px;color:var(--muted);margin-top:3px;display:flex;gap:8px;align-items:center}
+  .mini{height:6px;border-radius:999px;background:#0d1728;border:1px solid var(--line);overflow:hidden;margin-top:8px}
+  .mini span{display:block;height:100%;width:0;border-radius:999px;
+    background:linear-gradient(90deg,var(--teal),var(--cyan));transition:width .45s cubic-bezier(.2,.8,.2,1)}
+  .card.done{border-color:rgba(52,211,153,.42)}
+  .card.done .mini span{background:linear-gradient(90deg,var(--ok),var(--teal))}
+  .tick{font-size:13px;color:var(--ok);display:none}
+  .card.done .tick{display:inline}
+  .chev{color:var(--dim);font-size:20px;line-height:1}
+
+  /* ===== شاشة المادة ===== */
+  .back{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--muted);
+    background:rgba(255,255,255,.04);border:1px solid var(--line);padding:6px 12px;border-radius:999px;margin:12px 4px 0}
+  .back:active{transform:scale(.97)}
+  .srcbox{margin:14px 0 4px;padding:11px 13px;border-radius:13px;font-size:12.5px;color:var(--muted);
+    background:rgba(56,189,248,.06);border:1px solid rgba(56,189,248,.2);line-height:1.6}
+  .srcbox b{color:#cfe4ff;font-weight:600}
+
+  .sec{margin-top:18px}
+  .sec-h{display:flex;align-items:center;gap:9px;margin:0 4px 9px;font-size:13.5px;color:var(--muted)}
+  .sec-h::before{content:"";width:3px;height:15px;border-radius:2px;
+    background:linear-gradient(180deg,var(--teal),var(--violet))}
+  .sec-h span{font-weight:600;color:#c9d8ee}
+
+  .row{
+    display:flex;align-items:flex-start;gap:11px;width:100%;text-align:right;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:12px 13px;margin-bottom:8px;
+    transition:background .2s ease,border-color .2s ease,transform .16s ease;
+  }
+  .row:active{transform:scale(.99)}
+  .num{flex:0 0 28px;height:28px;border-radius:9px;display:grid;place-items:center;
+    font-size:13px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.05);border:1px solid var(--line)}
+  .row .txt{flex:1;min-width:0}
+  .row .t{font-size:15.5px;line-height:1.45}
+  .row .p{font-size:12.5px;color:var(--dim);margin-top:3px}
+  .box{flex:0 0 24px;height:24px;margin-top:2px;border-radius:8px;border:1.8px solid var(--line2);
+    display:grid;place-items:center;transition:all .2s ease}
+  .box svg{width:14px;height:14px;opacity:0;transform:scale(.6);transition:all .2s ease}
+  .row.done{background:linear-gradient(155deg,rgba(52,211,153,.13),rgba(45,212,191,.06));
+    border-color:rgba(52,211,153,.4)}
+  .row.done .t{color:#bfe9d6}
+  .row.done .num{background:rgba(52,211,153,.16);border-color:rgba(52,211,153,.4);color:#8ff0c8}
+  .row.done .box{background:linear-gradient(160deg,var(--ok),var(--teal));border-color:transparent}
+  .row.done .box svg{opacity:1;transform:scale(1)}
+
+  .actions{display:flex;justify-content:center;margin:22px 0 6px}
+  .btn{font-size:13.5px;color:var(--muted);background:rgba(255,255,255,.04);
+    border:1px solid var(--line);padding:8px 18px;border-radius:999px;transition:all .2s ease}
+  .btn.armed{color:#ffc9c9;border-color:rgba(248,113,113,.5);background:rgba(248,113,113,.1)}
+
+  footer{margin:26px 0 6px;text-align:center;font-size:12px;color:var(--dim);line-height:1.8}
+  footer b{color:var(--muted);font-weight:600}
+
+  .view{display:none}
+  .view.on{display:block;animation:in .28s cubic-bezier(.2,.8,.2,1)}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap"><div class="bar">
+  <div class="bar-row">
+    <div class="bar-title" id="barTitle">خلصت <b>٠</b> من ٢٠٢</div>
+    <div class="pct" id="barPct">٠٪</div>
+  </div>
+  <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="202" aria-valuenow="0" id="barTrack">
+    <div class="fill" id="barFill"></div>
+  </div>
+</div></div></div>
+
+<div class="wrap">
+
+  <section class="view on" id="viewHome">
+    <div class="head">
+      <div class="kicker"><i></i> أولى ثانوي أزهري · الترم الأول</div>
+      <h1>فهرس كل المواد</h1>
+      <p class="sub">دوس على المادة، وبعدين على الدرس اللي خلصته يتحط عليه ✓</p>
+    </div>
+    <div class="cards" id="cards"></div>
+    <footer>
+      <b>فهرس المواد — أولى ثانوي أزهري</b><br>
+      الفهارس من الكتب الرسمية وتوزيع المقرر ٢٠٢٦/٢٠٢٧.<br>
+      التقدم محفوظ على جهازك، مش محتاج نت.
+    </footer>
+  </section>
+
+  <section class="view" id="viewSubject">
+    <button class="back" id="backBtn" type="button">‹ كل المواد</button>
+    <div class="head">
+      <div class="kicker"><i></i> <span id="sKicker">الترم الأول</span></div>
+      <h1 id="sTitle">—</h1>
+      <p class="sub" id="sSub">—</p>
+    </div>
+    <div class="srcbox" id="sSrc"></div>
+    <div id="sBody"></div>
+    <div class="actions"><button class="btn" id="resetBtn" type="button">صفّر المادة</button></div>
+  </section>
+
+</div>
+
+<script>
+var DATA = [
+ {
+  "id": "quran",
+  "name": "القرآن الكريم",
+  "emoji": "📖",
+  "src": "خطة توزيع مقرر القرآن الكريم — قطاع المعاهد ٢٠٢٦/٢٠٢٧",
+  "secs": [
+   {
+    "n": "الحفظ — سورة النساء",
+    "items": [
+     {
+      "t": "النساء ٢٤–٧٣",
+      "p": "من «والمحصنات من النساء» إلى «فأفوز فوزًا عظيمًا»"
+     },
+     {
+      "t": "النساء ٧٤–١٠٣",
+      "p": "من «فليقاتل في سبيل الله» إلى «كتابًا موقوتًا»"
+     },
+     {
+      "t": "النساء ١٠٤–١٤٧",
+      "p": "من «ولا تهنوا في ابتغاء القوم» إلى «وكان الله شاكرًا عليمًا»"
+     },
+     {
+      "t": "مراجعة عامة للمقرر",
+      "p": "يناير — قبل الامتحان"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "feqh",
+  "name": "الفقه الحنفي",
+  "emoji": "📘",
+  "src": "المختار من الاختيار لتعليل المختار + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "كتاب الطهارة",
+    "items": [
+     {
+      "t": "الوضوء: تعريفه وفرائضه",
+      "p": "ص ١١–١٣",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "سنن الوضوء ومستحباته",
+      "p": "ص ١٣–١٦",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "نواقض الوضوء",
+      "p": "ص ١٧–٢١",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "فصل في الغسل",
+      "p": "ص ٢٢–٢٥",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "الماء الطهور وأحكام الجنب",
+      "p": "ص ٢٦ و٢٧",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "المياه التي يجوز بها التطهير",
+      "p": "ص ٢٨–٣٠",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "جلود الميتة والأسآر",
+      "p": "ص ٣١–٣٨",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "باب التيمم",
+      "p": "ص ٣٩–٤٧",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "المسح على الخفين",
+      "p": "ص ٤٨–٥٥",
+      "sec": "كتاب الطهارة"
+     },
+     {
+      "t": "فصل في الاستنجاء",
+      "p": "ص ٧٤–٧٦",
+      "sec": "كتاب الطهارة"
+     }
+    ]
+   },
+   {
+    "n": "كتاب الصلاة",
+    "items": [
+     {
+      "t": "تعريف الصلاة ومواقيتها",
+      "p": "ص ٧٩–٨٢",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "الأوقات المستحبة والمكروهة",
+      "p": "ص ٨٣–٨٦",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "باب الأذان والإقامة",
+      "p": "ص ٨٧–٩٠",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "شروط صحة الصلاة",
+      "p": "ص ٩١ و٩٣–٩٦",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "تكبيرة الإحرام والقراءة",
+      "p": "ص ٩٧–١٠١",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "الركوع والسجود والتشهد",
+      "p": "ص ١٠٢–١٠٧",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "القراءة والإمامة",
+      "p": "ص ١٠٨–١١٢",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "أحكام متفرقة في الإمامة",
+      "p": "ص ١١٣–١١٦",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "باب سجود السهو",
+      "p": "ص ١٤٦–١٥٠",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "باب صلاة الجمعة",
+      "p": "ص ١٦٦–١٦٩",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "بقية أحكام الجمعة",
+      "p": "ص ١٧٠–١٧٣",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "باب صلاة العيدين",
+      "p": "ص ١٧٤–١٧٧",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "تكبير التشريق وصلاة الخوف",
+      "p": "ص ١٧٨–١٨٣",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "باب الجنائز",
+      "p": "ص ١٨٤–١٩٦",
+      "sec": "كتاب الصلاة"
+     },
+     {
+      "t": "باب الشهيد",
+      "p": "ص ١٩٧–١٩٩",
+      "sec": "كتاب الصلاة"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tafsir",
+  "name": "التفسير وعلوم القرآن",
+  "emoji": "🕌",
+  "src": "تيسير تفسير النسفي + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "علوم القرآن",
+    "items": [
+     {
+      "t": "مقدمة في علوم القرآن"
+     },
+     {
+      "t": "التعريف بالقرآن الكريم وبأسمائه ومقاصده"
+     },
+     {
+      "t": "أول ما نزل وآخر ما نزل"
+     },
+     {
+      "t": "المكي والمدني"
+     }
+    ]
+   },
+   {
+    "n": "التفسير",
+    "items": [
+     {
+      "t": "سورة النبأ",
+      "p": "كاملة"
+     },
+     {
+      "t": "سورة النازعات ١–٢٦",
+      "p": "إلى «لعبرة لمن يخشى»"
+     },
+     {
+      "t": "سورة النازعات ٢٧–٤٦",
+      "p": "من «أنتم أشد خلقًا» إلى آخر السورة"
+     },
+     {
+      "t": "سورة عبس"
+     },
+     {
+      "t": "سورة التكوير"
+     },
+     {
+      "t": "سورة الانفطار"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hadith",
+  "name": "الحديث وعلومه",
+  "emoji": "📜",
+  "src": "تيسير فتح المبدي بشرح مختصر الزبيدي + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "علم الحديث",
+    "items": [
+     {
+      "t": "تمهيد: علم الحديث ومصطلحات المحدثين"
+     },
+     {
+      "t": "تقسيم الخبر باعتبار طرقه إلى الحديث العزيز"
+     },
+     {
+      "t": "من الحديث الغريب إلى الحديث الصحيح لغيره"
+     }
+    ]
+   },
+   {
+    "n": "التراجم",
+    "items": [
+     {
+      "t": "الإمام البخاري"
+     },
+     {
+      "t": "الإمام مسلم"
+     },
+     {
+      "t": "أبو داود"
+     }
+    ]
+   },
+   {
+    "n": "الأحاديث المقررة",
+    "items": [
+     {
+      "t": "الأحاديث ١–٤",
+      "p": "يُحفظ منها الحديث رقم ١"
+     },
+     {
+      "t": "الأحاديث ٥–٧",
+      "p": "يُحفظ منها الحديث رقم ٦"
+     },
+     {
+      "t": "الأحاديث ٨–١٠",
+      "p": "يُحفظ منها الحديث رقم ٨"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tawhid",
+  "name": "التوحيد والمنطق",
+  "emoji": "☝️",
+  "src": "تيسير شرح جوهرة التوحيد + تيسير شرح الملوي على السلم + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "التوحيد",
+    "items": [
+     {
+      "t": "مقدمة الجوهرة وشرحها",
+      "p": "الحمد وأقسامه وأركانه، الصلاة والسلام على النبي ﷺ، تعريف النبي والرسول"
+     },
+     {
+      "t": "وجوب معرفة الله ورأي العلماء في طريق وجوب المعرفة"
+     },
+     {
+      "t": "الحكم وأقسامه"
+     },
+     {
+      "t": "الإيمان والإسلام وأدلة أهل السنة"
+     },
+     {
+      "t": "تعريف الإسلام وأركانه"
+     },
+     {
+      "t": "بقية المقرر إلى الصفة النفسية",
+      "p": "من تعريف الإسلام حتى «بكل هذه الوسائل» — ص ٦٨"
+     }
+    ]
+   },
+   {
+    "n": "المنطق (الأزهر)",
+    "items": [
+     {
+      "t": "نشأة علم المنطق وأنواع العلم الحادث"
+     },
+     {
+      "t": "الدلالة وتقسيم اللازم عند المناطقة"
+     },
+     {
+      "t": "مباحث الألفاظ إلى التعريف الثاني"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "culture",
+  "name": "الثقافة الإسلامية",
+  "emoji": "🌍",
+  "src": "كتاب الثقافة الإسلامية — لجنة المناهج بالأزهر + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "الموضوعات المقررة",
+    "items": [
+     {
+      "t": "أدب الحوار"
+     },
+     {
+      "t": "حول المفهوم الصحيح للهجرة"
+     },
+     {
+      "t": "الفهم الصحيح لمسألة دار الإسلام ودار الحرب"
+     },
+     {
+      "t": "قضية التكفير"
+     },
+     {
+      "t": "المفهوم الصحيح للجهاد في الإسلام"
+     },
+     {
+      "t": "المفهوم الصحيح لمنصب الخلافة"
+     },
+     {
+      "t": "المفهوم الصحيح لآيات الحاكمية في القرآن الكريم"
+     },
+     {
+      "t": "التحذير من الانضمام لجماعات العنف والإرهاب"
+     },
+     {
+      "t": "حكم التدخين والخمر والمخدرات"
+     },
+     {
+      "t": "الإلحاد"
+     },
+     {
+      "t": "أهل السنة والجماعة"
+     },
+     {
+      "t": "السلفية"
+     },
+     {
+      "t": "ملحق: وثيقة الأخوة الإنسانية",
+      "p": "مختصر الوثيقة من أجل السلام العالمي والعيش المشترك"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nahw",
+  "name": "النحو",
+  "emoji": "✍️",
+  "src": "شرح ابن عقيل على ألفية ابن مالك (٢٩٨ ص) + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "من الكلام إلى إعراب المعتل",
+    "items": [
+     {
+      "t": "الكلام وما يتألف منه",
+      "p": "ص ٩"
+     },
+     {
+      "t": "علامات الاسم",
+      "p": "ص ١١"
+     },
+     {
+      "t": "علامات الفعل",
+      "p": "ص ١٤"
+     },
+     {
+      "t": "علامات الحرف وأقسامه",
+      "p": "ص ١٥"
+     },
+     {
+      "t": "المعرب والمبني",
+      "p": "ص ٢٢"
+     },
+     {
+      "t": "الحروف",
+      "p": "ص ٢٧"
+     },
+     {
+      "t": "أنواع الإعراب وعلاماته",
+      "p": "ص ٣٣"
+     },
+     {
+      "t": "إعراب الأسماء الستة",
+      "p": "ص ٣٥"
+     },
+     {
+      "t": "إعراب المثنى وما ألحق به",
+      "p": "ص ٤٣"
+     },
+     {
+      "t": "جمع المذكر السالم وإعرابه",
+      "p": "ص ٤٩"
+     },
+     {
+      "t": "جمع المؤنث السالم وإعرابه",
+      "p": "ص ٥٩"
+     },
+     {
+      "t": "إعراب الممنوع من الصرف",
+      "p": "ص ٦٦"
+     },
+     {
+      "t": "الأفعال الخمسة",
+      "p": "ص ٦٦"
+     },
+     {
+      "t": "إعراب المعتل من الأسماء",
+      "p": "ص ٦٧"
+     },
+     {
+      "t": "إعراب المعتل من الأفعال",
+      "p": "ص ٦٩"
+     }
+    ]
+   },
+   {
+    "n": "النكرة والمعرفة",
+    "items": [
+     {
+      "t": "النكرة والمعرفة",
+      "p": "ص ٧٥"
+     },
+     {
+      "t": "الضمير",
+      "p": "ص ٧٧"
+     },
+     {
+      "t": "العلم",
+      "p": "ص ٩٢"
+     },
+     {
+      "t": "الموصول وشرط جملة الصلة",
+      "p": "ص ١١٠"
+     }
+    ]
+   },
+   {
+    "n": "الابتداء والخبر",
+    "items": [
+     {
+      "t": "الابتداء",
+      "p": "ص ١٤١"
+     },
+     {
+      "t": "أقسام المبتدأ",
+      "p": "ص ١٤٢"
+     },
+     {
+      "t": "أقسام الخبر",
+      "p": "ص ١٤٧"
+     },
+     {
+      "t": "الخبر الجملة واستتار الضمير وإبرازه"
+     },
+     {
+      "t": "الخبر شبه الجملة"
+     },
+     {
+      "t": "جواز تعدد الخبر"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sarf",
+  "name": "الصرف",
+  "emoji": "🔤",
+  "src": "الصرف الميسر في تصريف الأفعال + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "المقرر",
+    "items": [
+     {
+      "t": "التعريف بعلم الصرف",
+      "p": "ص ٦"
+     },
+     {
+      "t": "المجرد والمزيد",
+      "p": "ص ١٤"
+     },
+     {
+      "t": "أدلة الزيادة",
+      "p": "ص ٢١"
+     },
+     {
+      "t": "الميزان الصرفي",
+      "p": "ص ٣٨"
+     },
+     {
+      "t": "ما يراعى في الميزان وما لا يراعى",
+      "p": "ص ٤٦"
+     },
+     {
+      "t": "البحث في المعاجم",
+      "p": "ص ٥٣"
+     },
+     {
+      "t": "الفعل من حيث التجرد والزيادة: المجرد",
+      "p": "ص ٦٢"
+     },
+     {
+      "t": "الفعل من حيث التجرد والزيادة: المزيد",
+      "p": "ص ٦٨"
+     },
+     {
+      "t": "صياغة الفعل المضارع",
+      "p": "ص ٧٧"
+     },
+     {
+      "t": "أبواب مضارع الثلاثي",
+      "p": "ص ٨٤"
+     },
+     {
+      "t": "صياغة فعل الأمر",
+      "p": "ص ٩٨"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "balagha",
+  "name": "البلاغة",
+  "emoji": "🎭",
+  "src": "البلاغة العربية + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "مدخل إلى علم البلاغة",
+    "items": [
+     {
+      "t": "أهمية البلاغة وفائدة دراستها"
+     },
+     {
+      "t": "تعريف البلاغة وتقسيمها إلى علوم ثلاثة"
+     },
+     {
+      "t": "الفصاحة"
+     }
+    ]
+   },
+   {
+    "n": "علم المعاني",
+    "items": [
+     {
+      "t": "أحوال الإسناد الخبري"
+     },
+     {
+      "t": "تقسيم الكلام إلى خبر وإنشاء"
+     },
+     {
+      "t": "المجاز العقلي"
+     }
+    ]
+   },
+   {
+    "n": "المسند إليه",
+    "items": [
+     {
+      "t": "المسند إليه: صوره وأحواله"
+     },
+     {
+      "t": "حذف المسند إليه"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "adab",
+  "name": "الأدب والنصوص",
+  "emoji": "📚",
+  "src": "تاريخ الأدب العربي ونصوصه + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "الأدب",
+    "items": [
+     {
+      "t": "بيئة العصر الجاهلي وتأثيرها في الحياة الأدبية"
+     },
+     {
+      "t": "الشعر الجاهلي"
+     },
+     {
+      "t": "أغراض الشعر الجاهلي"
+     },
+     {
+      "t": "النثر الجاهلي"
+     },
+     {
+      "t": "الشعر في عصر صدر الإسلام"
+     }
+    ]
+   },
+   {
+    "n": "النصوص",
+    "items": [
+     {
+      "t": "في وصف الفرس والصيد لامرئ القيس",
+      "p": "النص كله دراسة + حفظ ٧ أبيات من أوله إلى «بخيط موصل»"
+     },
+     {
+      "t": "عروة بن الورد يحاور زوجه",
+      "p": "النص كله دراسة + حفظ ٧ أبيات من أوله إلى «ومنظر»"
+     },
+     {
+      "t": "خطبة قس بن ساعدة",
+      "p": "دراسة وحفظ كامل"
+     },
+     {
+      "t": "مدح الرسول وصحابته لحسان بن ثابت",
+      "p": "النص كله دراسة + حفظ ١٠ أبيات إلى «جاهد جدعوا»"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mot",
+  "name": "المطالعة والإنشاء",
+  "emoji": "📝",
+  "src": "كتاب المطالعة والإنشاء + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "المطالعة",
+    "items": [
+     {
+      "t": "سيدنا موسى والخضر"
+     },
+     {
+      "t": "الإسلام بريء من صراع الطبقات",
+      "p": "قراءة"
+     },
+     {
+      "t": "في أمثال العرب"
+     },
+     {
+      "t": "زهد الصحابة في صدر الإسلام"
+     },
+     {
+      "t": "زينب بنت جحش",
+      "p": "قراءة"
+     }
+    ]
+   },
+   {
+    "n": "الإنشاء",
+    "items": [
+     {
+      "t": "المقدمات الإنشائية وتقاسيم الإنشاء"
+     },
+     {
+      "t": "وسائل تنمية ملكة الإنشاء: مطالعة النصوص الفصيحة وحفظها"
+     },
+     {
+      "t": "موضوعان: قيمة السماع ومطالعة النصوص"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "science",
+  "name": "العلوم المتكاملة",
+  "emoji": "🔬",
+  "src": "كتاب العلوم المتكاملة + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "الوحدة الأولى — النظام البيئي المائي",
+    "items": [
+     {
+      "t": "١-١ الغلاف المائي على كوكب الأرض"
+     },
+     {
+      "t": "٢-١ الخواص الكيميائية للماء"
+     },
+     {
+      "t": "٣-١ الخواص الفيزيائية للماء"
+     },
+     {
+      "t": "٤-١ المحاليل المائية وخواصها"
+     },
+     {
+      "t": "٥-١ الأهمية البيولوجية للماء"
+     },
+     {
+      "t": "٦-١ التكيفات البيولوجية للكائنات الحية في البيئة المائية"
+     },
+     {
+      "t": "٧-١ تأثير غازات الغلاف الجوي على البيئات المائية"
+     },
+     {
+      "t": "٨-١ تأثير الضوء والإشعاع الشمسي على البيئات المائية"
+     },
+     {
+      "t": "٩-١ تأثير الضغط المائي على الكائنات الحية"
+     },
+     {
+      "t": "١٠-١ التوازن البيئي ودور الإنسان في استدامة الحياة المائية"
+     }
+    ]
+   },
+   {
+    "n": "الوحدة الثانية — الغلاف الجوي",
+    "items": [
+     {
+      "t": "١-٢ مكونات وطبقات الغلاف الجوي"
+     },
+     {
+      "t": "٢-٢ التفاعلات الكيميائية في الغلاف الجوي"
+     },
+     {
+      "t": "٣-٢ العوامل الفيزيائية وتأثيرها في الغلاف الجوي"
+     },
+     {
+      "t": "٤-٢ الغلاف الجوي ودور العلم في استدامته"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "history",
+  "name": "التاريخ المصري",
+  "emoji": "🏛️",
+  "src": "كتاب مصر الحضارة + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "الوحدة الأولى — مدخل لدراسة الحضارة",
+    "items": [
+     {
+      "t": "الحضارة والتاريخ"
+     },
+     {
+      "t": "مصادر دراسة الحضارات"
+     },
+     {
+      "t": "عوامل قيام الحضارات"
+     }
+    ]
+   },
+   {
+    "n": "الوحدة الثانية — حضارة مصر القديمة",
+    "items": [
+     {
+      "t": "ملامح من تاريخ مصر القديمة"
+     },
+     {
+      "t": "الحياة الاقتصادية"
+     },
+     {
+      "t": "الحياة السياسية والإدارية"
+     },
+     {
+      "t": "الحياة الاجتماعية"
+     },
+     {
+      "t": "الحياة الدينية"
+     },
+     {
+      "t": "الحياة الثقافية والفكرية"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "algebra",
+  "name": "الجبر",
+  "emoji": "➗",
+  "src": "كتاب الرياضيات للصف الأول الثانوي + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "الأعداد المركبة",
+    "items": [
+     {
+      "t": "مقدمة عن الأعداد المركبة"
+     },
+     {
+      "t": "العمليات على الأعداد المركبة"
+     }
+    ]
+   },
+   {
+    "n": "معادلة الدرجة الثانية",
+    "items": [
+     {
+      "t": "تحديد نوع جذري المعادلة التربيعية"
+     },
+     {
+      "t": "العلاقة بين جذري معادلة الدرجة الثانية ومعاملات حدودها"
+     },
+     {
+      "t": "تكوين المعادلة التربيعية متى عُلم جذراها"
+     }
+    ]
+   },
+   {
+    "n": "الدوال والمتباينات",
+    "items": [
+     {
+      "t": "إشارة الدالة الثابتة والخطية"
+     },
+     {
+      "t": "إشارة الدالة التربيعية"
+     },
+     {
+      "t": "متباينات الدرجة الثانية في مجهول واحد"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trig",
+  "name": "حساب المثلثات",
+  "emoji": "📐",
+  "src": "كتاب الرياضيات للصف الأول الثانوي + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "الزوايا والقياس",
+    "items": [
+     {
+      "t": "الزاوية الموجهة وموقعها في المستوى الإحداثي المتعامد"
+     },
+     {
+      "t": "القياس الستيني والقياس الدائري للزاوية"
+     }
+    ]
+   },
+   {
+    "n": "الدوال المثلثية",
+    "items": [
+     {
+      "t": "الدوال المثلثية وإشاراتها"
+     },
+     {
+      "t": "الدوال المثلثية لبعض الزوايا الخاصة"
+     },
+     {
+      "t": "الزوايا المنتسبة"
+     },
+     {
+      "t": "إيجاد قياس زاوية بمعلومية إحدى نسبها المثلثية"
+     }
+    ]
+   },
+   {
+    "n": "المعادلات والتمثيل البياني",
+    "items": [
+     {
+      "t": "الحل العام للمعادلات المثلثية"
+     },
+     {
+      "t": "التمثيل البياني لدالة الجيب"
+     },
+     {
+      "t": "التمثيل البياني لدالة جيب التمام"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "geometry",
+  "name": "الهندسة",
+  "emoji": "📏",
+  "src": "كتاب الرياضيات للصف الأول الثانوي + توزيع المنهج الرسمي",
+  "secs": [
+   {
+    "n": "وحدة التشابه",
+    "items": [
+     {
+      "t": "تشابه المضلعات"
+     },
+     {
+      "t": "العلاقة بين محيطي مضلعين متشابهين ومعامل التشابه"
+     },
+     {
+      "t": "تشابه المثلثات"
+     },
+     {
+      "t": "نتائج هامة على التشابه (نظرية ١ ونظرية ٢)"
+     },
+     {
+      "t": "العلاقة بين مساحتي سطحي مثلثين متشابهين (نظرية ٣)"
+     },
+     {
+      "t": "نظرية ٤"
+     },
+     {
+      "t": "تطبيقات التشابه في الدائرة"
+     }
+    ]
+   },
+   {
+    "n": "المستقيمات المتوازية والأجزاء المتناسبة",
+    "items": [
+     {
+      "t": "نظرية تاليس العامة والخاصة"
+     },
+     {
+      "t": "منصفا الزاوية والأجزاء المتناسبة (نظرية ٣)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "phil",
+  "name": "الفلسفة والمنطق",
+  "emoji": "🧠",
+  "src": "كتاب الفلسفة والمنطق لوزارة التربية والتعليم (الأزهر ملهوش كتاب مطبوع للمادة)",
+  "secs": [
+   {
+    "n": "الوحدة الأولى — الفلسفة",
+    "items": [
+     {
+      "t": "التفكير ودوره في مواجهة الخرافة"
+     },
+     {
+      "t": "التفكير العلمي وتقدم المجتمع"
+     },
+     {
+      "t": "علاقة الفلسفة بالدين والعلم"
+     },
+     {
+      "t": "الفلسفة والإبداع الإنساني"
+     },
+     {
+      "t": "نشأة الفلسفة"
+     },
+     {
+      "t": "القيم الفلسفية"
+     },
+     {
+      "t": "الفلسفة والتحصين الفكري"
+     }
+    ]
+   },
+   {
+    "n": "الوحدة الثانية — المنطق",
+    "items": [
+     {
+      "t": "أهمية المنطق"
+     },
+     {
+      "t": "علاقة المنطق باللغة"
+     },
+     {
+      "t": "أخطاء التفكير"
+     },
+     {
+      "t": "القضايا المنطقية"
+     },
+     {
+      "t": "الاستدلال المباشر"
+     },
+     {
+      "t": "الاستدلال غير المباشر"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "english",
+  "name": "الإنجليزي",
+  "emoji": "🇬🇧",
+  "src": "English for Secondary Schools + A Glimpse of Revelation 1 — توزيع المنهج الرسمي (القسم العلمي)",
+  "secs": [
+   {
+    "n": "English for Secondary Schools",
+    "items": [
+     {
+      "t": "Unit 1"
+     },
+     {
+      "t": "Unit 2"
+     },
+     {
+      "t": "Unit 3"
+     },
+     {
+      "t": "Revision 1"
+     },
+     {
+      "t": "Unit 4"
+     },
+     {
+      "t": "Units 5–6"
+     },
+     {
+      "t": "Revision 2"
+     }
+    ]
+   },
+   {
+    "n": "A Glimpse of Revelation 1",
+    "items": [
+     {
+      "t": "Unit 2"
+     },
+     {
+      "t": "Unit 3"
+     }
+    ]
+   }
+  ]
+ }
+];
+(function(){
+  "use strict";
+  var KEY = "goo-fahras-v1";
+  var AR = ["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+  function ar(n){ return String(n).replace(/[0-9]/g, function(d){ return AR[+d]; }); }
+
+  var TOTAL = 0;
+  DATA.forEach(function(s){
+    s.count = 0;
+    s.secs.forEach(function(sec){ s.count += sec.items.length; });
+    TOTAL += s.count;
+    s.secs.forEach(function(sec){
+      sec.items.forEach(function(it,i){ it.k = s.id + ":" + sec.n + ":" + i; });
+    });
+  });
+
+  var done = {};
+  try{
+    var raw = localStorage.getItem(KEY);
+    if(raw){ var v = JSON.parse(raw); if(v && typeof v === "object"){ for(var k in v) if(v[k]) done[k]=1; } }
+  }catch(e){}
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(done)); }catch(e){} }
+  function countDone(s){ var c=0; s.secs.forEach(function(sec){ sec.items.forEach(function(it){ if(done[it.k]) c++; }); }); return c; }
+  function totalDone(){ var c=0; for(var k in done) if(done[k]) c++; return c; }
+
+  var el = function(id){ return document.getElementById(id); };
+  var viewHome = el("viewHome"), viewSubject = el("viewSubject");
+  var current = null;
+
+  function paintGlobal(){
+    var d = totalDone(), pct = TOTAL ? Math.round(d/TOTAL*100) : 0;
+    el("barTitle").innerHTML = "خلصت <b>" + ar(d) + "</b> من " + ar(TOTAL);
+    el("barPct").textContent = ar(pct) + "٪";
+    el("barFill").style.width = pct + "%";
+    el("barTrack").setAttribute("aria-valuenow", String(d));
+  }
+
+  function buildCards(){
+    var host = el("cards");
+    host.innerHTML = "";
+    DATA.forEach(function(s){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "card"; b.setAttribute("data-sid", s.id);
+      b.innerHTML = '<span class="em">' + s.emoji + '</span>' +
+        '<span class="body">' +
+          '<span class="name">' + s.name + '<span class="tick">✓</span></span>' +
+          '<span class="meta"><span class="cnt"></span></span>' +
+          '<span class="mini"><span></span></span>' +
+        '</span><span class="chev">›</span>';
+      b.addEventListener("click", function(){ openSubject(s.id); });
+      host.appendChild(b);
+    });
+    paintCards();
+  }
+
+  function paintCards(){
+    Array.prototype.forEach.call(document.querySelectorAll(".card"), function(c){
+      var s = byId(c.getAttribute("data-sid"));
+      var d = countDone(s), pct = Math.round(d/s.count*100);
+      c.querySelector(".cnt").textContent = ar(d) + " من " + ar(s.count) + " درس";
+      c.querySelector(".mini span").style.width = pct + "%";
+      c.classList.toggle("done", d === s.count);
+    });
+  }
+
+  function byId(id){ for(var i=0;i<DATA.length;i++) if(DATA[i].id===id) return DATA[i]; return null; }
+
+  function openSubject(id){
+    var s = byId(id); if(!s) return;
+    current = s;
+    el("sTitle").textContent = s.emoji + " " + s.name;
+    el("sSrc").innerHTML = "<b>المصدر:</b> " + s.src;
+    var body = el("sBody"); body.innerHTML = "";
+    var n = 1;
+    s.secs.forEach(function(sec){
+      var wrap = document.createElement("div"); wrap.className = "sec";
+      var h = document.createElement("div"); h.className = "sec-h";
+      h.innerHTML = "<span>" + sec.n + "</span>";
+      wrap.appendChild(h);
+      sec.items.forEach(function(it){
+        var row = document.createElement("button");
+        row.type = "button"; row.className = "row"; row.setAttribute("data-k", it.k);
+        row.setAttribute("role", "checkbox");
+        row.innerHTML = '<span class="num">' + ar(n) + '</span>' +
+          '<span class="txt"><span class="t">' + it.t + '</span>' +
+          (it.p ? '<span class="p">' + it.p + '</span>' : '') + '</span>' +
+          '<span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#04140e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>';
+        if(done[it.k]) row.classList.add("done");
+        row.setAttribute("aria-checked", done[it.k] ? "true" : "false");
+        row.addEventListener("click", function(){
+          if(done[it.k]) delete done[it.k]; else done[it.k] = 1;
+          save();
+          row.classList.toggle("done", !!done[it.k]);
+          row.setAttribute("aria-checked", done[it.k] ? "true" : "false");
+          paintSubjectHead(); paintCards(); paintGlobal();
+        });
+        wrap.appendChild(row);
+        n++;
+      });
+      body.appendChild(wrap);
+    });
+    paintSubjectHead();
+    viewHome.classList.remove("on"); viewSubject.classList.add("on");
+    window.scrollTo({top:0, behavior:"instant" in window ? "instant" : "auto"});
+    if(history.pushState) history.pushState({s:id}, "", "#" + id);
+  }
+
+  function paintSubjectHead(){
+    if(!current) return;
+    var d = countDone(current), pct = Math.round(d/current.count*100);
+    el("sSub").textContent = "خلصت " + ar(d) + " من " + ar(current.count) + " درس · " + ar(pct) + "٪";
+  }
+
+  function goHome(push){
+    current = null;
+    viewSubject.classList.remove("on"); viewHome.classList.add("on");
+    paintCards(); paintGlobal();
+    window.scrollTo(0,0);
+    if(push && history.pushState) history.pushState({}, "", location.pathname + location.search);
+  }
+
+  el("backBtn").addEventListener("click", function(){ goHome(true); });
+
+  var armed = null;
+  el("resetBtn").addEventListener("click", function(){
+    var btn = el("resetBtn");
+    if(!armed){
+      armed = setTimeout(function(){ armed=null; btn.classList.remove("armed"); btn.textContent="صفّر المادة"; }, 4000);
+      btn.classList.add("armed"); btn.textContent = "متأكد؟ دوس تاني";
+      return;
+    }
+    clearTimeout(armed); armed=null; btn.classList.remove("armed"); btn.textContent="صفّر المادة";
+    if(!current) return;
+    current.secs.forEach(function(sec){ sec.items.forEach(function(it){ delete done[it.k]; }); });
+    save();
+    openSubject(current.id);
+  });
+
+  window.addEventListener("popstate", function(){
+    var id = (location.hash || "").replace("#","");
+    if(id && byId(id)) openSubject(id); else goHome(false);
+  });
+
+  buildCards(); paintGlobal();
+  var startId = (location.hash || "").replace("#","");
+  if(startId && byId(startId)) openSubject(startId);
+})();
+</script>
+</body>
+</html>
